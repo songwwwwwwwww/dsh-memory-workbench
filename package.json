@@ -1,0 +1,76 @@
+{
+  "name": "@songwwwwwwwww/dsh-memory-workbench",
+  "version": "0.8.0",
+  "description": "A memory workbench for DeepSeek Harness with project libraries, semantic and literal search, and a review queue for conversation notes.",
+  "private": true,
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/types/index.d.ts",
+  "license": "BSD-3-Clause",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/songwwwwwwwww/dsh-memory-workbench.git"
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "memory",
+    "knowledge-base",
+    "rag",
+    "embedding",
+    "rerank"
+  ],
+  "files": [
+    "lib",
+    "locale",
+    "docs",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "client"
+  ],
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./client": "./client/index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.1.0 || ^4.2.0-alpha.2",
+    "@deepseek-ai/dsh-credentials": ">=0.2.2-rc.5 <0.2.3 || >=0.2.3-alpha.3 <1",
+    "@deepseek-ai/dsh-llm": ">=0.2.2-rc.5 <0.2.3 || >=0.2.3-alpha.3 <1",
+    "@deepseek-ai/dsh-tools": ">=0.2.2-rc.5 <0.2.3 || >=0.2.3-alpha.3 <1",
+    "@deepseek-ai/schemastery": "^3.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "typescript": "^5.9.2"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "smoke": "node scripts/smoke.mjs",
+    "verify:pack": "node scripts/verify-release.mjs"
+  }
+}

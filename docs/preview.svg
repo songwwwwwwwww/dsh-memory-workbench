@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151b25"/>
+      <stop offset="1" stop-color="#10141c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f9cf9"/>
+      <stop offset="1" stop-color="#7ee787"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="638" height="298" rx="18" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="637" height="297" rx="17.5" fill="none" stroke="#2a3444" stroke-width="1.5"/>
+
+  <!-- 待审区：虚线框 + 三条候审条目 -->
+  <rect x="36" y="62" width="168" height="176" rx="12" fill="#171e2a" stroke="#39465c" stroke-width="2" stroke-dasharray="7 6"/>
+  <g fill="#39465c">
+    <rect x="56" y="92" width="118" height="10" rx="5"/>
+    <rect x="56" y="112" width="96" height="10" rx="5"/>
+    <rect x="56" y="132" width="128" height="10" rx="5"/>
+    <rect x="56" y="152" width="74" height="10" rx="5"/>
+  </g>
+  <circle cx="184" cy="218" r="9" fill="none" stroke="#7ee787" stroke-width="2.5"/>
+  <path d="M180 218 l3 3 l6 -7" fill="none" stroke="#7ee787" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 箭头 -->
+  <g stroke="#4a5a72" stroke-width="2.5" stroke-linecap="round" fill="none">
+    <path d="M214 150 h34"/>
+    <path d="M240 142 l8 8 l-8 8"/>
+    <path d="M398 150 h34"/>
+    <path d="M424 142 l8 8 l-8 8"/>
+  </g>
+
+  <!-- 向量索引：点阵 -->
+  <rect x="258" y="62" width="132" height="176" rx="12" fill="#151c27" stroke="#2a3444" stroke-width="1.5"/>
+  <g fill="#4f9cf9">
+    <circle cx="288" cy="100" r="5"/>
+    <circle cx="318" cy="118" r="4" opacity="0.85"/>
+    <circle cx="348" cy="96" r="3.5" opacity="0.7"/>
+    <circle cx="296" cy="146" r="3.5" opacity="0.7"/>
+    <circle cx="330" cy="152" r="5" opacity="0.9"/>
+    <circle cx="358" cy="136" r="3" opacity="0.6"/>
+    <circle cx="284" cy="190" r="3" opacity="0.6"/>
+    <circle cx="316" cy="196" r="4" opacity="0.8"/>
+    <circle cx="350" cy="186" r="3.5" opacity="0.7"/>
+  </g>
+  <g stroke="#2f4a6d" stroke-width="1.5" fill="none" opacity="0.9">
+    <path d="M288 100 L318 118 L330 152"/>
+    <path d="M318 118 L348 96"/>
+    <path d="M296 146 L318 118"/>
+    <path d="M330 152 L358 136"/>
+    <path d="M284 190 L316 196 L350 186"/>
+    <path d="M316 196 L330 152"/>
+  </g>
+
+  <!-- 答案卡：三条文本 + 强调条 -->
+  <rect x="442" y="62" width="162" height="176" rx="12" fill="#151c27" stroke="#2a3444" stroke-width="1.5"/>
+  <rect x="462" y="88" width="6" height="46" rx="3" fill="url(#accent)"/>
+  <g fill="#4a5a72">
+    <rect x="480" y="90" width="100" height="9" rx="4.5"/>
+    <rect x="480" y="108" width="86" height="9" rx="4.5"/>
+    <rect x="480" y="126" width="94" height="9" rx="4.5"/>
+  </g>
+  <g fill="#39465c">
+    <rect x="462" y="156" width="118" height="9" rx="4.5"/>
+    <rect x="462" y="174" width="102" height="9" rx="4.5"/>
+    <rect x="462" y="192" width="70" height="9" rx="4.5"/>
+  </g>
+  <g fill="#7ee787" opacity="0.9">
+    <circle cx="580" cy="160" r="3"/>
+    <circle cx="580" cy="178" r="3" opacity="0.7"/>
+    <circle cx="580" cy="196" r="3" opacity="0.5"/>
+  </g>
+
+  <!-- 底部进度条：embedding → rerank → 生成 -->
+  <rect x="36" y="258" width="568" height="5" rx="2.5" fill="#1d2633"/>
+  <rect x="36" y="258" width="332" height="5" rx="2.5" fill="url(#accent)"/>
+  <circle cx="368" cy="260.5" r="5" fill="#7ee787"/>
+</svg>

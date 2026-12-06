@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Memory Workbench",
+    "description": "Project memory for DeepSeek Harness with semantic and literal search and a review queue for conversation notes.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,16 @@
+# dsh bundle patch: insert this plugin into a profile's layer stack.
+#
+# 这里只放「可长期沿用的默认值」。本机路径、密钥、个人库位置**不要**写进来：
+#   - 密钥只放环境变量名（embeddingApiKeyEnv / rerankApiKeyEnv），值由 ctx.credentials 解析；
+#   - 库位置首次运行用 kb_library({action:"setup", storageRoot:"..."}) 落到运行时设置文件，
+#     或直接改你 profile 的 cordis.patch.yml 覆盖 config.storageRoot。
+- insert:
+    - id: dsh-memory-workbench
+      name: '@songwwwwwwwww/dsh-memory-workbench'
+      config:
+        defaultKb: dsh
+        embeddingBaseURL: https://dashscope.aliyuncs.com/compatible-mode/v1
+        embeddingModel: text-embedding-v4
+        embeddingApiKeyEnv: KB_EMBED_API_KEY
+        rerankProtocol: dashscope
+        autoRefine: true
